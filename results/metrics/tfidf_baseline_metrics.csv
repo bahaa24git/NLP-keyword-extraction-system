@@ -1,0 +1,3 @@
+split,model,top_k,hit_rate,precision,recall,f1
+validation,tfidf_baseline,5,0.335,0.0834,0.12311780336581045,0.09943960891856446
+test,tfidf_baseline,5,0.328,0.0806,0.1185642836128273,0.09596380521490655

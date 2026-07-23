@@ -1,0 +1,62 @@
+[
+  {
+    "split": "validation",
+    "model": "Word2Vec Baseline Embedding",
+    "top_k": 5,
+    "hit_rate_at_5": 0.109,
+    "overlap_precision": 0.0228,
+    "overlap_recall": 0.03365810451727192,
+    "overlap_f1": 0.027184929056873735,
+    "overlap_tp": 114,
+    "overlap_fp": 4886,
+    "overlap_fn": 3273,
+    "phrase_accuracy": 0.9585378596074243,
+    "phrase_precision": 0.0228,
+    "phrase_recall": 0.04653061224489796,
+    "phrase_f1": 0.030604026845637584,
+    "tn": 166847,
+    "fp": 4886,
+    "fn": 2336,
+    "tp": 114,
+    "confusion_matrix": [
+      [
+        166847,
+        4886
+      ],
+      [
+        2336,
+        114
+      ]
+    ]
+  },
+  {
+    "split": "test",
+    "model": "Word2Vec Baseline Embedding",
+    "top_k": 5,
+    "hit_rate_at_5": 0.118,
+    "overlap_precision": 0.0252,
+    "overlap_recall": 0.037069726390114736,
+    "overlap_f1": 0.030003571853792117,
+    "overlap_tp": 126,
+    "overlap_fp": 4874,
+    "overlap_fn": 3273,
+    "phrase_accuracy": 0.957820097482964,
+    "phrase_precision": 0.0252,
+    "phrase_recall": 0.05193734542456719,
+    "phrase_f1": 0.03393482359278212,
+    "tn": 162781,
+    "fp": 4874,
+    "fn": 2300,
+    "tp": 126,
+    "confusion_matrix": [
+      [
+        162781,
+        4874
+      ],
+      [
+        2300,
+        126
+      ]
+    ]
+  }
+]

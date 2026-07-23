@@ -1,0 +1,9 @@
+metric,best_model,best_score
+accuracy,TF-IDF Advanced,0.964946113910431
+precision,TF-IDF Advanced,0.1464
+recall,TF-IDF Advanced,0.3017312448474856
+f1,TF-IDF Advanced,0.19714516563425802
+hit_rate_at_k,TF-IDF Advanced,0.572
+overlap_precision,TF-IDF Advanced,0.1464
+overlap_recall,TF-IDF Advanced,0.21535745807590467
+overlap_f1,TF-IDF Advanced,0.17430646505536374

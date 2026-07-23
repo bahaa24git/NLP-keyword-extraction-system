@@ -1,0 +1,3 @@
+split,model,top_k,hit_rate,precision,recall,f1
+validation,embedding_advanced,5,0.34,0.077,0.11366991437850606,0.091808751639442
+test,embedding_advanced,5,0.355,0.0796,0.11709326272433068,0.0947731872842005

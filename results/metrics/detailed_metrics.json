@@ -1,0 +1,102 @@
+{
+    "tfidf_baseline": {
+        "model": "TF-IDF Baseline",
+        "phrase_level": {
+            "accuracy": 0.9610773690182913,
+            "precision": 0.0806,
+            "recall": 0.16611706512778235,
+            "f1": 0.10853757069754916,
+            "confusion_matrix": [
+                [
+                    163058,
+                    4597
+                ],
+                [
+                    2023,
+                    403
+                ]
+            ]
+        },
+        "document_level": {
+            "hit_rate_at_k": 0.328,
+            "overlap_precision": 0.0806,
+            "overlap_recall": 0.1185642836128273,
+            "overlap_f1": 0.09596380521490655
+        }
+    },
+    "tfidf_advanced": {
+        "model": "TF-IDF Advanced",
+        "phrase_level": {
+            "accuracy": 0.964946113910431,
+            "precision": 0.1464,
+            "recall": 0.3017312448474856,
+            "f1": 0.19714516563425802,
+            "confusion_matrix": [
+                [
+                    163387,
+                    4268
+                ],
+                [
+                    1694,
+                    732
+                ]
+            ]
+        },
+        "document_level": {
+            "hit_rate_at_k": 0.572,
+            "overlap_precision": 0.1464,
+            "overlap_recall": 0.21535745807590467,
+            "overlap_f1": 0.17430646505536374
+        }
+    },
+    "word2vec_baseline": {
+        "model": "Word2Vec Baseline",
+        "phrase_level": {
+            "accuracy": 0.9577025064528077,
+            "precision": 0.0232,
+            "recall": 0.04781533388293487,
+            "f1": 0.031241583625100995,
+            "confusion_matrix": [
+                [
+                    162771,
+                    4884
+                ],
+                [
+                    2310,
+                    116
+                ]
+            ]
+        },
+        "document_level": {
+            "hit_rate_at_k": 0.11,
+            "overlap_precision": 0.0232,
+            "overlap_recall": 0.0341276846131215,
+            "overlap_f1": 0.02762233599238004
+        }
+    },
+    "embedding_advanced": {
+        "model": "Embedding Advanced",
+        "phrase_level": {
+            "accuracy": 0.9610185735032132,
+            "precision": 0.0796,
+            "recall": 0.1640560593569662,
+            "f1": 0.10719095071370859,
+            "confusion_matrix": [
+                [
+                    163053,
+                    4602
+                ],
+                [
+                    2028,
+                    398
+                ]
+            ]
+        },
+        "document_level": {
+            "hit_rate_at_k": 0.355,
+            "overlap_precision": 0.0796,
+            "overlap_recall": 0.11709326272433068,
+            "overlap_f1": 0.0947731872842005
+        }
+    }
+}

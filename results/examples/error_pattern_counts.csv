@@ -1,0 +1,17 @@
+error_label,count,model
+too_generic_or_extra_terms,1000,TF-IDF Baseline
+missed_multiword_keywords,864,TF-IDF Baseline
+no_overlap,672,TF-IDF Baseline
+partial_match,328,TF-IDF Baseline
+too_generic_or_extra_terms,1000,TF-IDF Advanced
+missed_multiword_keywords,758,TF-IDF Advanced
+partial_match,572,TF-IDF Advanced
+no_overlap,428,TF-IDF Advanced
+too_generic_or_extra_terms,1000,Word2Vec Baseline
+missed_multiword_keywords,896,Word2Vec Baseline
+no_overlap,890,Word2Vec Baseline
+partial_match,110,Word2Vec Baseline
+too_generic_or_extra_terms,1000,Embedding Advanced
+missed_multiword_keywords,813,Embedding Advanced
+no_overlap,645,Embedding Advanced
+partial_match,355,Embedding Advanced
