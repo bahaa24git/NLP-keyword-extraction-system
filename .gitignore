@@ -1,7 +1,6 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
-*$py.class
 *.so
 
 # Virtual environments
@@ -10,23 +9,16 @@ __pycache__/
 venv/
 env/
 
-# Jupyter / notebooks
+# Notebook checkpoints
 .ipynb_checkpoints/
 
-# OS / editor
+# OS / editor settings
 .DS_Store
 .vscode/
-*.swp
-*.swo
 
-# Local environment files
+# Local environment secrets
 .env
 .env.*
 
-# Streamlit / app caches
+# Streamlit cache
 .streamlit/
-
-# Model artifacts and generated outputs
-# Keep only if you want to commit them intentionally:
-# results/models/
-# results/metrics/
